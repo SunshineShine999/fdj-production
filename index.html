@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>寰宇影业 | Global Cinema Studio</title>
+    <style>
+        /* 基础样式：打造电影质感 */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0a0a0a; /* 深黑色背景 */
+            color: #ffffff;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        /* 导航栏 */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background: rgba(0,0,0,0.8);
+            position: fixed;
+            width: 100%;
+            box-sizing: border-box;
+            z-index: 1000;
+        }
+
+        .logo { font-weight: bold; font-size: 24px; color: #d4af37; } /* 金色 Logo */
+
+        /* 巨幕海报区 */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.5), #0a0a0a), 
+                        url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 60px; margin-bottom: 10px; letter-spacing: 5px; }
+        .hero p { font-size: 20px; color: #ccc; }
+
+        /* 作品集部分 */
+        .section-title { padding: 50px 50px 20px; font-size: 30px; border-left: 5px solid #d4af37; margin: 40px 50px; }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 0 50px 50px;
+        }
+
+        .movie-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .movie-card img { width: 100%; height: 400px; object-fit: cover; }
+        
+        .movie-card:hover { transform: scale(1.03); }
+
+        .movie-info {
+            position: absolute;
+            bottom: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.9));
+            width: 100%;
+            padding: 20px;
+        }
+
+        /* 底部 */
+        footer { padding: 50px; background: #000; text-align: center; color: #666; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">寰宇影业</div>
+        <div>首页 · 作品 · 关于 · 联络</div>
+    </nav>
+
+    <div class="hero">
+        <h1>用光影记录时代</h1>
+        <p>每一帧都是艺术，每一个故事都是传奇</p>
+    </div>
+
+    <h2 class="section-title">最新作品 / LATEST WORKS</h2>
+
+    <div class="gallery">
+        <div class="movie-card">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&q=80&w=800" alt="电影">
+            <div class="movie-info">
+                <h3>星际边缘</h3>
+                <p>2026 | 科幻 / 冒险</p>
+            </div>
+        </div>
+        <div class="movie-card">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&q=80&w=800" alt="电影">
+            <div class="movie-info">
+                <h3>午夜霓虹</h3>
+                <p>2025 | 悬疑 / 都市</p>
+            </div>
+        </div>
+        <div class="movie-card">
+            <img src="https://images.unsplash.com/photo-1535016120720-40c646bebbdc?auto=format&fit=crop&q=80&w=800" alt="电影">
+            <div class="movie-info">
+                <h3>荒漠余晖</h3>
+                <p>2026 | 纪录片</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 寰宇影业有限公司. 版权所有.
+    </footer>
+
+</body>
+</html>
